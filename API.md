@@ -13,9 +13,10 @@
 - email [Адрес электронной почты] *
 - password [Пароль] *
 
-**RESPONSES**: {
-> access_token: string,
-> token_type: string,
-> expires_at: datetime,
-> role: string
-}
+**RESPONSES**:
+`{`
+`access_token: string,`
+`token_type: string,`
+`expires_at: datetime,`
+`role: string`
+`}`
