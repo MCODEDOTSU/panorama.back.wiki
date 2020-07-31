@@ -2,17 +2,20 @@
 
 ## Аутентификация
 
-*Аутентификация пользователя в системе*
-
-**NOAUTH**
+*Аутентификация пользователя в системе [NOAUTH]*
 
 **METHOD**: POST
 
 **NAME**: api/login
 
-**REQUEST**:
+**QUERY PARAMETERS**:
 
-- name [Имя пользователя] *
+- email [Адрес электронной почты] *
 - password [Пароль] *
 
-**RETURN**: Data
+**RESPONSES**: {
+> access_token: string,
+> token_type: string,
+> expires_at: datetime,
+> role: string
+}
