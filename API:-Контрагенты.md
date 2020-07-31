@@ -53,7 +53,16 @@
                     person_id: integer | null,
                 }
             ],
-            address: string | null,
+            address: {
+                id: integer,
+                index: integer,
+                region: string,
+                city: string,
+                street: string,
+                build: string,
+                created_at: datetime,
+                updated_at: datetime
+            } | null,
         }
     ]
 
@@ -103,7 +112,59 @@
                 person_id: integer | null,
             }
         ],
-        address: string | null
+        address: {
+            id: integer,
+            index: integer,
+            region: string,
+            city: string,
+            street: string,
+            build: string,
+            created_at: datetime,
+            updated_at: datetime
+        } | null
+    }
+
+## Создать контрагента
+
+**METHOD**: POST
+
+**NAME**: api/contractor
+
+**QUERY PARAMETERS:**
+
+* name [Наименование]
+* full_name [Полное наименование]
+* inn [ИНН]
+* kpp [КПП]
+* logo [Путь к изображению]
+* city [Город контрагента]
+* street [Улица]
+* build [Номер дома]
+
+**RESPONSES**:
+
+    {
+        id: integer,
+        name: string,
+        full_name: string,
+        inn: string,
+        kpp: string | null,
+        address_id: integer | null,
+        created_at: datetime | null,
+        updated_at: datetime | null,
+        logo: string | null,
+        modules: [ ],
+        users: [ ],
+        address: {
+            id: integer,
+            index: integer,
+            region: string,
+            city: string,
+            street: string,
+            build: string,
+            created_at: datetime,
+            updated_at: datetime
+        } | null
     }
 
 ## Изменить контрагента
@@ -135,16 +196,6 @@
         created_at: datetime | null,
         updated_at: datetime | null,
         logo: string | null,
-        address: {
-            id: integer,
-            index: integer,
-            region: string,
-            city: string,
-            street: string,
-            build: string,
-            created_at: datetime,
-            updated_at: datetime
-        },
         modules: [
             {
                 id: integer,
@@ -182,5 +233,5 @@
             build: string,
             created_at: datetime,
             updated_at: datetime
-        }
+        } | null
     }
