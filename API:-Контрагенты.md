@@ -132,14 +132,16 @@
 
 **QUERY PARAMETERS:**
 
-* name * [Наименование]
-* full_name * [Полное наименование]
-* inn * [ИНН]
-* kpp [КПП]
-* logo [Путь к изображению]
-* city [Город контрагента]
-* street [Улица]
-* build [Номер дома]
+    name*: string // Наименование
+    full_name*: string // Полное наименование
+    inn*: string // ИНН
+    kpp: string // КПП
+    logo: string // Путь к изображению
+    address: {
+        city: string // Город контрагента
+        street: string // Улица
+        build: string // Номер дома
+    }
 
 **RESPONSES**:
 
@@ -171,18 +173,21 @@
 
 **METHOD**: PUT
 
-**NAME**: api/contractor/**ID**
+**NAME**: api/contractor
 
 **QUERY PARAMETERS:**
 
-* name [Наименование]
-* full_name [Полное наименование]
-* inn [ИНН]
-* kpp [КПП]
-* logo [Путь к изображению]
-* city [Город контрагента]
-* street [Улица]
-* build [Номер дома]
+    id*: integer // Идентификатор
+    name*: string // Наименование
+    full_name*: string // Полное наименование
+    inn*: string // ИНН
+    kpp: string // КПП
+    logo: string // Путь к изображению
+    address: {
+        city: string // Город контрагента
+        street: string // Улица
+        build: string // Номер дома
+    }
 
 **RESPONSES**:
 
@@ -372,7 +377,9 @@
 
 **QUERY PARAMETERS:**
 
-* file * [Файл] **FormData**
+    FormData: {
+        file*: file // Файл
+    }
 
 **RESPONSES**:
 
