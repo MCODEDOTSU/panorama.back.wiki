@@ -112,9 +112,11 @@
 * lastname * [Фамилия]
 * middlename [Отчество]
 * date_of_birth [Дата рождения]
-* city [Город]
-* street [Улица]
-* build [Номер дома]
+* address: {
+- city [Город]
+- street [Улица]
+- build [Номер дома]
+}
 * phones [Телефоны]
 * note [Заметка]
 
@@ -170,9 +172,11 @@
 * lastname * [Фамилия]
 * middlename [Отчество]
 * date_of_birth [Дата рождения]
-* city [Город]
-* street [Улица]
-* build [Номер дома]
+* address: {
+- city [Город]
+- street [Улица]
+- build [Номер дома]
+}
 * phones [Телефоны]
 * note [Заметка]
 
