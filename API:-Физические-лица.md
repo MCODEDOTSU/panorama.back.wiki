@@ -108,17 +108,17 @@
 
 **QUERY PARAMETERS:**
 
-    firstname* : string // Имя
-    lastname* : string // Фамилия
-    middlename : string // Отчество
-    date_of_birth : date // Дата рождения
+    firstname*: string // Имя
+    lastname*: string // Фамилия
+    middlename: string // Отчество
+    date_of_birth: date // Дата рождения
     address: {
-        city : string // Город
-        street : string // Улица
-        build : string // Дом
+        city: string // Город
+        street: string // Улица
+        build: string // Дом
     }
-    phones : text // Список телефонов
-    note : text // Заметка
+    phones: text // Список телефонов
+    note: text // Заметка
 
 **RESPONSES**:
 
@@ -168,17 +168,17 @@
 
 **QUERY PARAMETERS:**
 
-    firstname* : string // Имя
-    lastname* : string // Фамилия
-    middlename : string // Отчество
-    date_of_birth : date // Дата рождения
+    firstname*: string // Имя
+    lastname*: string // Фамилия
+    middlename: string // Отчество
+    date_of_birth: date // Дата рождения
     address: {
-        city : string // Город
-        street : string // Улица
-        build : string // Дом
+        city: string // Город
+        street: string // Улица
+        build: string // Дом
     }
-    phones : text // Список телефонов
-    note : text // Заметка
+    phones: text // Список телефонов
+    note: text // Заметка
 
 **RESPONSES**:
 
