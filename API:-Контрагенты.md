@@ -63,10 +63,6 @@
 
 **NAME**: api/contractor/**ID**
 
-**QUERY PARAMETERS:**
-
-* ID * [Идентификатор контрагента]
-
 **RESPONSES**:
 
     {
@@ -110,47 +106,81 @@
         address: string | null
     }
 
-## Получить данные профиля
+## Изменить контрагента
 
-**METHOD**: GET
+**METHOD**: PUT
 
-**NAME**: api/user
+**NAME**: api/contractor/**ID**
+
+**QUERY PARAMETERS:**
+
+* name [Наименование]
+* full_name [Полное наименование]
+* inn [ИНН]
+* kpp [КПП]
+* logo [Путь к изображению]
+* city [Город контрагента]
+* street [Улица]
+* build [Номер дома]
 
 **RESPONSES**:
 
     {
         id: integer,
         name: string,
-        email: string,
-        email_verified_at: datetime | null,
-        contractor_id: integer,
+        full_name: string,
+        inn: string,
+        kpp: string | null,
+        address_id: integer | null,
         created_at: datetime | null,
         updated_at: datetime | null,
-        role: string,
-        post: string | null,
-        photo: string | null,
-        person_id: integer | null,
-        contractor: {
+        logo: string | null,
+        address: {
             id: integer,
-            name: string,
-            full_name: string,
-            inn: string,
-            kpp: string | null,
-            address_id: integer | null,
-            created_at: datetime | null,
-            updated_at: datetime | null,
-            logo: string | null
+            index: integer,
+            region: string,
+            city: string,
+            street: string,
+            build: string,
+            created_at: datetime,
+            updated_at: datetime
         },
-        contractor_address: string | null,
-        modules: [ {
-            id: integer,
-            title: string,
-            description: string,
-            created_at: datetime | null,
-            updated_at: datetime | null,
-            pivot: {
+        modules: [
+            {
+                id: integer,
+                title: string,
+                description: string,
+                created_at: datetime | null,
+                updated_at: datetime | null,
+                pivot: {
+                    contractor_id: integer,
+                    module_id: integer
+                }
+            },
+        ],
+        users: [
+            {
+                id: integer,
+                name: string,
+                email: string,
+                email_verified_at: datetime | null,
                 contractor_id: integer,
-                module_id: integer,
+                created_at: datetime | null,
+                updated_at: datetime | null,
+                role: string,
+                post: string | null,
+                photo: string | null,
+                person_id: integer | null,
             }
-        } ],
+        ],
+        address: {
+            id: integer,
+            index: integer,
+            region: string,
+            city: string,
+            street: string,
+            build: string,
+            created_at: datetime,
+            updated_at: datetime
+        }
     }
